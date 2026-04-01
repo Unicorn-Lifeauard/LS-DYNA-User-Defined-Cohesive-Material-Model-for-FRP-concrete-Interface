@@ -228,19 +228,4 @@ This material definition contains **7 cards**:
 
 ---
 
-##  5. Repository Structure
-
-```
-├── solver/
-│   └── ls971.exe
-├── src/
-│   └── user_material.f
-├── examples/
-│   └── demo_case.k
-├── docs/
-│   └── theory.pdf
-└── README.md
-```
-
----
 
