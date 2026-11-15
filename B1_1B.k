@@ -1,20 +1,6 @@
-$ R5 CONTROLLED BOUNDARY-CONTACT CANDIDATE, not yet a beam fit claim.
-$ UMAT is byte-identical to R3/R4. Reuse ls971_commonR3.exe; no rebuild.
-$ All original concrete, FRP, cohesive, DIF and mixed-mode data remain R4.
-$ Original beam nodes/elements, ramp, stroke and sampling remain unchanged.
-$ Only external bearing transmission is changed to unilateral frictionless contact.
-$ Contact slaves are exactly the original loading/support node groups (4/2/3).
-$ Added flat tooling dimensions are NUMERICAL planes, not measured roller sizes.
-$ Beam nodal UY is not prescribed at loading/supports. Keep Z symmetry and X pin.
-$ PRIMARY LOAD: signed slave Y force of contact101, times100/5=20.
-$ PRIMARY DISPLACEMENT: beam node81 UY; head node100011 separately records stroke.
-$ Do NOT interpret old Set4 NODFOR internal sum as the external loading reaction.
-$ No force clipping, absolute values, artificial shifts, friction, extra damping.
-$ Static target0.02 uses numerical20 mm/s, both rate effects OFF; not real-time0.02.
-$ Dynamic uses physical20 mm/s with both original rate effects ON.
 *KEYWORD MEMORY=0 MEMORY2=0
 *TITLE
-B1-1B test0.02 NUM20 RATEOFF - R5 unilateral bearings
+B1-1B
 *CONTROL_ENERGY
          2         2         2         2
 *CONTROL_TERMINATION
